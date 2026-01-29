@@ -1,0 +1,1 @@
+{"timestamp": "2026-01-27T09:15:23.836655Z", "event_type": "device_registered", "severity": "INFO", "user_id": null, "device_id": null, "details": {"device_id": "demo_device", "device_info": {"type": "demo"}}, "event_id": "evt_a56a3f4cdaf7a4d8", "source": "firmware_update_system"}

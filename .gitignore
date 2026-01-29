@@ -1,0 +1,15 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Security Project Generated Artifacts
+server_keys/
+server_certs/
+server_logs/
+client_storage/
+client_backups/
+packages/
+temp_firmware.bin
+
+# Ignore VS Code settings
+.vscode/
